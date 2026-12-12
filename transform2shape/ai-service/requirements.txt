@@ -1,0 +1,13 @@
+# Core (always required - runs the full pipeline with the built-in 2.5D relief backend)
+fastapi>=0.110
+uvicorn[standard]>=0.29
+python-multipart>=0.0.9
+numpy>=1.26
+pillow>=10.2
+opencv-python-headless>=4.9
+trimesh>=4.4
+scipy>=1.11
+networkx>=3.2
+pydantic>=2.6
+httpx>=0.27          # only for tests/smoke_test.py (FastAPI TestClient)
+fast-simplification>=0.1.7   # optional mesh decimation

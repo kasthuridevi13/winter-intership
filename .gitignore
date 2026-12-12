@@ -7,3 +7,9 @@ node_modules/
 
 # Build outputs
 dist/
+
+# Python
+__pycache__/
+*.pyc
+venv/
+.venv/

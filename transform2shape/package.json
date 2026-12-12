@@ -1,0 +1,11 @@
+{
+  "name": "transform2shape",
+  "private": true,
+  "scripts": {
+    "setup": "node scripts/setup-env.mjs",
+    "install:all": "npm --prefix server install && npm --prefix client install",
+    "dev:server": "npm --prefix server run dev",
+    "dev:client": "npm --prefix client run dev",
+    "dev:ai": "cd ai-service && python -m uvicorn app.main:app --reload --port 8000"
+  }
+}

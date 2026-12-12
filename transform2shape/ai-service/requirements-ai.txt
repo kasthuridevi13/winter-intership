@@ -1,0 +1,20 @@
+# Optional AI extras (GPU strongly recommended). Install AFTER requirements.txt
+# 1) PyTorch: pick the right build for your machine from https://pytorch.org/get-started/locally/
+torch
+torchvision
+# 2) Object detection (YOLOv8) - weights auto-download on first run
+ultralytics>=8.2
+# 3) Background removal for TripoSR
+rembg[cpu]>=2.0.57
+onnxruntime
+# 4) TripoSR runtime deps (the TripoSR repo itself is cloned into vendor/TripoSR - see README)
+omegaconf==2.3.0
+einops>=0.7.0
+transformers>=4.35
+huggingface-hub
+imageio[ffmpeg]
+xatlas
+moderngl
+# 5) Optional text-to-image for real Text-to-3D (ENABLE_TEXT2IMG=true)
+diffusers>=0.29
+accelerate

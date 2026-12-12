@@ -1,0 +1,39 @@
+:root {
+  /* Burgundy & champagne-gold luxury palette */
+  --bg-0: #0c0306;
+  --bg-1: #14060a;
+  --bg-2: #1d0a10;
+  --bg-3: #290f18;
+  --surface: rgba(255, 236, 230, 0.045);
+  --surface-2: rgba(255, 236, 230, 0.075);
+  --border: rgba(255, 214, 200, 0.12);
+  --border-strong: rgba(255, 214, 200, 0.24);
+
+  --burgundy: #7b1e3a;
+  --burgundy-deep: #5a1228;
+  --wine: #a3294a;
+  --rose: #d8687f;
+  --gold: #d6b370;
+  --gold-soft: #f0dcae;
+  --ivory: #f8eee9;
+  --muted: #b9a2a6;
+  --faint: #7d6a6e;
+
+  --ok: #6fcf97;
+  --warn: #f2c94c;
+  --err: #ff6b7d;
+  --info: #7cb7ff;
+
+  --grad-burgundy: linear-gradient(135deg, #a3294a 0%, #7b1e3a 45%, #4d0f22 100%);
+  --grad-gold: linear-gradient(135deg, #f0dcae 0%, #d6b370 50%, #a98542 100%);
+  --grad-text: linear-gradient(120deg, #f8eee9 0%, #f0dcae 45%, #d8687f 100%);
+
+  --radius: 18px;
+  --radius-sm: 12px;
+  --shadow: 0 24px 60px -24px rgba(0, 0, 0, 0.75);
+  --glow: 0 0 0 1px rgba(214, 179, 112, 0.25), 0 10px 40px -10px rgba(163, 41, 74, 0.55);
+
+  --font-display: 'Playfair Display', Georgia, 'Times New Roman', serif;
+  --font-body: 'Inter', system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif;
+  --ease: cubic-bezier(0.22, 1, 0.36, 1);
+}
